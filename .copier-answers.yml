@@ -1,0 +1,4 @@
+# Copier template: gh:acme-fin/py-service-template
+# Applied manually — template repository was not accessible at migration time.
+_service_name: risk-scoring
+_package_name: risk

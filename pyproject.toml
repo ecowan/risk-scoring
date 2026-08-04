@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "risk-scoring"
+version = "0.3.1"
+description = "Transaction risk scoring service used by the fraud team."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "common-utils @ git+https://github.com/ecowan/common-utils.git@cursor.dev/6c63ccc",
+    "pydantic>=2.10",
+    "python-dateutil>=2.8.2",
+    "requests>=2.28.1",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.14",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "flake8>=7.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/risk"]
+
+[tool.hatch.build.targets.wheel.sources]
+"src" = ""
+
+[tool.hatch.metadata]
+allow-direct-references = true
