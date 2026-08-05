@@ -5,8 +5,8 @@ Transaction risk scoring service used by the fraud team.
 ## Development
 
 ```
-make install
-make test
+just install
+just test
 ```
 
-Runs on Python 3.11.
+Runs on Python 3.14.
