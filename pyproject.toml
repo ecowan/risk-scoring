@@ -1,0 +1,36 @@
+[project]
+name = "risk-scoring"
+version = "0.3.1"
+description = "risk-scoring — standardized Python service."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "common-utils @ git+https://github.com/ecowan/common-utils.git@cursor.dev/f1c5cc8",
+    "requests>=2.28.1",
+    "pydantic>=2.0",
+    "python-dateutil>=2.8.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/risk"]
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
