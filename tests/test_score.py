@@ -1,4 +1,4 @@
-from risk.score import score, Txn
+from risk.score import Txn, score
 
 
 def test_large_amount_scores_high():
